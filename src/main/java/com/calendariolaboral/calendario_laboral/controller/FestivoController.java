@@ -11,7 +11,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/festivos")
-@CrossOrigin(origins = "*")
+
 public class FestivoController {
 
     @Autowired

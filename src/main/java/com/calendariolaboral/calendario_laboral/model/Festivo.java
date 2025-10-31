@@ -11,30 +11,31 @@ public class Festivo {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "Nombre")
+    @Column(name = "nombre")
     private String nombre;
 
-    @Column(name = "Dia")
+    @Column(name = "dia")
     private Integer dia;
 
-    @Column(name = "Mes")
+    @Column(name = "mes")
     private Integer mes;
 
-    @Column(name = "DiasPascua")
+    @Column(name = "diaspascua")
     private Integer diasPascua;
 
     @ManyToOne
-    @JoinColumn(name = "IdPais")
+    @JoinColumn(name = "idpais")
     private Pais pais;
 
     @ManyToOne
-    @JoinColumn(name = "IdTipo")
+    @JoinColumn(name = "idtipo")
     private TipoFestivo tipoFestivo;
 
     @Transient
     private LocalDate fecha; // calculada, no persistida
 
     // ===== Getters & Setters =====
+
     public Long getId() {
         return id;
     }

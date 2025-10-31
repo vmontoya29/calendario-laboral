@@ -1,13 +1,24 @@
 package com.calendariolaboral.calendario_laboral.model;
 
+
+
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+
 import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 @Entity
+@Table(name = "pais")
 public class Pais {
+
     @Id
-    private Integer id;
-    private String nombre; // Nombre del país
+    @Column(name = "id")
+    private Integer id; 
+     
+   
+    @Column(name = "nombre")
+    private String nombre; 
 
     // Getters y Setters
     public Integer getId() {
